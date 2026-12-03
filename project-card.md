@@ -6,9 +6,9 @@ Team name: Intelligent Parking (proposed)
 
 | Name | GitHub username |
 |------|-----------------|
-| [Full name to confirm] | m4r1glen |
-| Aljoni Gjata | [GitHub username to confirm] |
-| Elkida Luzi | [GitHub username to confirm] |
+| Mariglen Allushi | m4r1glen |
+| Aljoni Gjata | 47J0N1|
+| Elkida Luzi | 0k1da|
 
 Repository: https://github.com/m4r1glen/Car_Parking_System
 
