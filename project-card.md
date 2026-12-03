@@ -7,7 +7,8 @@ Team name: Intelligent Parking (proposed)
 | Name | GitHub username |
 |------|-----------------|
 | [Full name to confirm] | m4r1glen |
-| [Teammate's full name] | [GitHub username] |
+| Aljoni Gjata | [GitHub username to confirm] |
+| Elkida Luzi | [GitHub username to confirm] |
 
 Repository: https://github.com/m4r1glen/Car_Parking_System
 
@@ -58,8 +59,9 @@ The finished application will record actual arrival and departure times, persist
 | Member | The part they build first |
 |--------|---------------------------|
 | m4r1glen | `ParkingLot` and `SpotStatus`: allocation, spot state and collection management. |
-| [Teammate to confirm] | `Vehicle`, `ParkingSession`, `StandardSession` and `MemberSession`: identity, validation and fee calculation. |
+| Aljoni Gjata | `Vehicle` and `ParkingSession`: identity, validation and shared session behavior (proposed). |
+| Elkida Luzi | `StandardSession` and `MemberSession`: fee calculation and polymorphism (proposed). |
 
-Both members will integrate the console and startup sample data after their initial classes are ready.
+All three members will integrate the console and startup sample data after their initial classes are ready.
 
-> Team names, membership and initial task assignments must be confirmed before submission. The detailed implementation plan is in [project.md](project.md).
+> The team name, remaining name and GitHub usernames, and initial task assignments must be confirmed before submission. The detailed implementation plan is in [project.md](project.md).
