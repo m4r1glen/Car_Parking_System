@@ -2,7 +2,7 @@
 
 ## Team
 
-Team name: Intelligent Parking (proposed)
+Team name: Intelligent Parking System
 
 | Name | GitHub username |
 |------|-----------------|
