@@ -59,8 +59,8 @@ The finished application will record actual arrival and departure times, persist
 | Member | The part they build first |
 |--------|---------------------------|
 | m4r1glen | `ParkingLot` and `SpotStatus`: allocation, spot state and collection management. |
-| Aljoni Gjata | `Vehicle` and `ParkingSession`: identity, validation and shared session behavior (proposed). |
-| Elkida Luzi | `StandardSession` and `MemberSession`: fee calculation and polymorphism (proposed). |
+| Aljoni Gjata | `Vehicle` and `ParkingSession`: identity, validation and shared session behavior. |
+| Elkida Luzi | `StandardSession` and `MemberSession`: fee calculation and polymorphism. |
 
 All three members will integrate the console and startup sample data after their initial classes are ready.
 
