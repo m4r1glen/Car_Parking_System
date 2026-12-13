@@ -4,23 +4,25 @@ public class Vehicle {
 
 //1.1.List of Properties
     private String vehicleOwner;
-    private String LicensePlate;
-    private static final int Hourly_fee = 100;
+    private final String licensePlate;
+    private boolean isMember;
 
 //1.2.Constructor
     //The Constructor runs once at a time, and can create an object with "new" keyword
-    public Vehicle(String carOwner,String LicensePlate) {
+    public Vehicle(String carOwner,String licensePlate,boolean isMember) {
         if(carOwner == null || carOwner.isBlank()){
             throw new IllegalArgumentException("The name of the vehicle's owner must not be null or blank!!");
         }
-        this.vehicleOwner = carOwner;
-        if((LicensePlate == null || LicensePlate.isBlank())){
+        this.vehicleOwner = carOwner.trim();
+        if((licensePlate == null || licensePlate.isBlank())){
             throw new IllegalArgumentException("License plate must not be null or blank!!");
         }
-        if(LicensePlate.length() != 7){
+        String normalizedPlate =licensePlate.replaceAll("\\s+","").toUpperCase() ;
+        if(normalizedPlate.length() != 7){
             throw new IllegalArgumentException("License is not 7 characters long!!");
         }  
-        this.LicensePlate = LicensePlate;
+        this.licensePlate = normalizedPlate;
+        this.isMember = isMember;
     }
 
 //2.2 Getter methods
@@ -30,11 +32,11 @@ public class Vehicle {
     }
 
     public String getLicensePlate() {
-        return LicensePlate;
+        return licensePlate;
     }
 
-    public int getHourly_fee() {
-        return Hourly_fee;
+    public boolean isMember() {
+        return isMember;
     }
 
     //2.3 Setter methods
@@ -43,33 +45,42 @@ public class Vehicle {
         if(newCarOwner == null || newCarOwner.isBlank()){
             throw new IllegalArgumentException("The name of the vehicle's owner must not be null or blank!!");
         }
-        this.vehicleOwner = newCarOwner;
+        this.vehicleOwner = newCarOwner.trim();
     }
 
-    public void setNewLicensePlate(String newLicense){
-        if((newLicense == null || newLicense.isBlank())){
-            throw new IllegalArgumentException("License plate must not be null or blank!!");
-        }
-        if(newLicense.length() != 7){
-            throw new IllegalArgumentException("License is not 7 characters long!!");
-        }  
-        this.LicensePlate = newLicense;
+    public void setNewMemberStatus(boolean newMemberStatus){
+        this.isMember = newMemberStatus;
     }
-
     //2.5 Other Methods
-    public int calculateTotalFee(int hours){
-        
-        if(hours <= 0){
-            throw new IllegalArgumentException("Hours must be greater than 0!!");
-        }
-
-        return hours*Hourly_fee;
+    
+    @Override 
+    public String toString(){
+        return " CarOwner ->" + vehicleOwner  + "\nLicense plate ->" + licensePlate + "\nMembership Status" + isMember;
     }
 
-    @Override 
+    @Override
+    public int hashCode() {
+        final int prime = 31;
+        int result = 1;
+        result = prime * result + ((licensePlate == null) ? 0 : licensePlate.hashCode());
+        return result;
+    }
 
-    public String toString(){
-        return " CarOwner ->" + vehicleOwner  + "\nLicense plate ->" + LicensePlate;
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj)
+            return true;
+        if (obj == null)
+            return false;
+        if (getClass() != obj.getClass())
+            return false;
+        Vehicle other = (Vehicle) obj;
+        if (licensePlate == null) {
+            if (other.licensePlate != null)
+                return false;
+        } else if (!licensePlate.equals(other.licensePlate))
+            return false;
+        return true;
     }
 }
 
