@@ -55,7 +55,7 @@ public class Vehicle {
     
     @Override 
     public String toString(){
-        return " CarOwner ->" + vehicleOwner  + "\nLicense plate ->" + licensePlate + "\nMembership Status" + isMember;
+        return "CarOwner ->" + vehicleOwner  + "\nLicense plate ->" + licensePlate + "\nMembership Status ->" + isMember;
     }
 
     @Override
