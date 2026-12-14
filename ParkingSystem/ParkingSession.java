@@ -62,6 +62,9 @@ public abstract class ParkingSession {
         if(completed){
             throw new IllegalStateException("Session is already completed!!");
         }
+        if (hoursParked <= 0) {
+        throw new IllegalStateException("Parking duration must be greater than zero.");
+        }
         this.completed = true;
     }
 
