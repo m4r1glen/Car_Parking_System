@@ -217,7 +217,7 @@ classDiagram
 - [x] Official PROJECT_CARD.md with team details and task distribution.
 - [x] README.md with execution instructions, menu description, class diagram and AI usage disclosure.
 - [x] Individual team commits.
-- [ ] sprint-1 submission tag.
+- [x] sprint-1 submission tag.
 
 ## Verification
 
