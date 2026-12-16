@@ -280,7 +280,11 @@ The implementation, code decisions and final changes in these classes are my own
 
 ### Aljoni Gjata
 
-*Individual AI usage disclosure to be added by Aljoni Gjata.*
+I independently designed and implemented `Vehicle.java`, `ParkingSession.java`, `StandardSession.java` and `MemberSession.java`.
+
+During development, I used AI as a support tool to review my code, help identify errors and explain Java concepts or methods when It was really needed. I also used the explanations and feedback to understand the issues and make the corrections myself.
+
+The implementation, code decisions and final changes in these classes are my own idea. AI was used for guidance and error checking, not to write these classes for me.
 
 ### Elkida Luzi
 
