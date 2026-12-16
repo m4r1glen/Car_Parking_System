@@ -12,9 +12,9 @@ The project demonstrates fundamental Object-Oriented Programming (OOP) concepts 
 
 | Name | GitHub | Responsibilities |
 |---|---|---|
-| Mariglen Allushi | m4r1glen | ParkingLot.java, SpotStatus.java |
-| Aljoni Gjata | 47J0N1 | Vehicle.java, ParkingSession.java, StandardSession.java, MemberSession.java |
-| Elkida Luzi | 0k1da | Main.java, ParkingConsole.java |
+| Mariglen Allushi | [@m4r1glen](https://github.com/m4r1glen) | [ParkingLot.java](ParkingSystem/ParkingLot.java), [SpotStatus.java](ParkingSystem/SpotStatus.java) |
+| Aljoni Gjata | [@47J0N1](https://github.com/47J0N1) | [Vehicle.java](ParkingSystem/Vehicle.java), [ParkingSession.java](ParkingSystem/ParkingSession.java), [StandardSession.java](ParkingSystem/StandardSession.java), [MemberSession.java](ParkingSystem/MemberSession.java) |
+| Elkida Luzi | [@0k1da](https://github.com/0k1da) | [Main.java](ParkingSystem/Main.java), [ParkingConsole.java](ParkingSystem/ParkingConsole.java) |
 
 ## Features
 
@@ -133,14 +133,14 @@ Parking duration is entered manually in whole hours during checkout.
 
 | Class | Responsibility |
 |---|---|
-| `Main` | Initializes the parking lot, creates sample data and starts the application. |
-| `ParkingConsole` | Handles user input, displays the menu and communicates with ParkingLot. |
-| `ParkingLot` | Manages vehicles, parking spaces, sessions, reservations, waiting lists and statistics. |
-| `SpotStatus` | Defines parking space states and their associated display symbols. |
-| `Vehicle` | Stores vehicle owner, license plate and membership information. |
-| `ParkingSession` | Abstract class representing a parking transaction. |
-| `StandardSession` | Calculates parking fees for standard customers. |
-| `MemberSession` | Calculates discounted parking fees for members. |
+| [`Main`](ParkingSystem/Main.java) | Initializes the parking lot, creates sample data and starts the application. |
+| [`ParkingConsole`](ParkingSystem/ParkingConsole.java) | Handles user input, displays the menu and communicates with ParkingLot. |
+| [`ParkingLot`](ParkingSystem/ParkingLot.java) | Manages vehicles, parking spaces, sessions, reservations, waiting lists and statistics. |
+| [`SpotStatus`](ParkingSystem/SpotStatus.java) | Defines parking space states and their associated display symbols. |
+| [`Vehicle`](ParkingSystem/Vehicle.java) | Stores vehicle owner, license plate and membership information. |
+| [`ParkingSession`](ParkingSystem/ParkingSession.java) | Abstract class representing a parking transaction. |
+| [`StandardSession`](ParkingSystem/StandardSession.java) | Calculates parking fees for standard customers. |
+| [`MemberSession`](ParkingSystem/MemberSession.java) | Calculates discounted parking fees for members. |
 
 ## Class Diagram
 
