@@ -59,9 +59,7 @@ The finished application will record actual arrival and departure times, persist
 | Member | The part they build first |
 |--------|---------------------------|
 | m4r1glen | `ParkingLot` and `SpotStatus`: allocation, spot state and collection management. |
-| Aljoni Gjata | `Vehicle` and `ParkingSession`: identity, validation and shared session behavior. |
-| Elkida Luzi | `StandardSession` and `MemberSession`: fee calculation and polymorphism. |
+| Aljoni Gjata | `Vehicle`, `ParkingSession`, `StandardSession` and `MemberSession`: identity, validation, session behavior and fee calculation. |
+| Elkida Luzi | `Main` and `ParkingConsole`: startup sample data and console interaction. |
 
-All three members will integrate the console and startup sample data after their initial classes are ready.
-
-> The team name, remaining name and GitHub usernames, and initial task assignments must be confirmed before submission. The detailed implementation plan is in [project.md](project.md).
+The detailed implementation plan is in [project.md](project.md).
