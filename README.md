@@ -144,7 +144,7 @@ Parking duration is entered manually in whole hours during checkout.
 
 ## Class Diagram
 
-The diagram shows the main relationships, fields and selected methods. Some methods, parameters and secondary dependencies are omitted for readability.
+The diagram shows the main relationships, fields and selected methods. Some methods and secondary dependencies are omitted for readability.
 
 ```mermaid
 classDiagram
@@ -162,7 +162,7 @@ classDiagram
     ParkingSession <|-- MemberSession
 
     class Main {
-        +main(String[] args)$ void
+        +main(String[] args) void$
     }
 
     class ParkingConsole {
@@ -180,11 +180,12 @@ classDiagram
         -List~ParkingSession~ parkingHistory
         -List~Vehicle~ waitingList
         -Vehicle[] reservations
-        +registerVehicle() boolean
-        +findVehicle() Vehicle
-        +parkVehicle() boolean
-        +checkoutVehicle() int
-        +reserveSpot() boolean
+        +registerVehicle(Vehicle vehicle) boolean
+        +findVehicle(String plate) Vehicle
+        +parkVehicle(String plate) boolean
+        +parkVehicle(String plate, int spotNumber) boolean
+        +checkoutVehicle(String plate, int hoursParked) int
+        +reserveSpot(String plate, int spotNumber) boolean
         +getTotalRevenue() int
     }
 
@@ -194,7 +195,7 @@ classDiagram
         -boolean isMember
         +getLicensePlate() String
         +isMember() boolean
-        +equals() boolean
+        +equals(Object obj) boolean
         +hashCode() int
     }
 
@@ -290,6 +291,10 @@ The implementation, code decisions and final changes in these classes are my own
 
 ### Elkida Luzi
 I used AI as a source of guidance when I needed help or clarification. I used its suggestions to guide my decisions, but I completed most of my contribution to the project myself.
+
+### Project-level AI assistance
+
+AI also generated the final versions of `Main.java` and `ParkingConsole.java` that were incorporated into the repository, and assisted with drafting the README and UML class diagram. The individual statements above describe each member's reported use of AI.
 
 ## Current Limitations
 
