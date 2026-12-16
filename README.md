@@ -272,13 +272,11 @@ Each class has a specific responsibility. The console handles user interaction, 
 
 ### Mariglen Allushi
 
-During the development of `ParkingLot.java` and `SpotStatus.java`, I used AI as a learning and guidance tool.
+I independently designed and implemented `ParkingLot.java` and `SpotStatus.java`.
 
-I asked AI to explain Java concepts step by step and provide examples from different applications. I then applied these concepts to our project by writing my own implementation.
+During development, I used AI as a support tool to review my code, help identify errors and explain Java concepts or methods when I needed clarification. I used this feedback to understand the problems and make the corrections myself.
 
-AI reviewed my code, identified mistakes and explained why they occurred. Based on these explanations, I worked on correcting my code and improving my understanding.
-
-The purpose of using AI was to develop my Java programming skills, understand Object-Oriented Programming concepts and improve my problem-solving abilities by learning from my mistakes.
+The implementation, code decisions and final changes in these classes are my own. AI was used for guidance and error checking, not to write these classes for me.
 
 ### Aljoni Gjata
 
