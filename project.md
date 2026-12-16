@@ -202,21 +202,22 @@ classDiagram
 
 ## Sprint 1 requirements checklist
 
-- [ ] At least four domain classes (our design has exactly five).
-- [ ] Private fields and final immutable properties.
-- [ ] Validated constructors and necessary setters.
-- [ ] Abstract superclass and at least two subclasses with distinct behavior.
-- [ ] Polymorphic invocation of overridden fee calculation in a loop over parent-type sessions, without instanceof.
-- [ ] Encapsulated ownership of object collections and iteration using List.
-- [ ] Enum with associated values.
-- [ ] Identity-based equals() and hashCode().
-- [ ] Business rules involving multiple collaborating objects.
-- [ ] Console separated from business logic, with at least four meaningful menu actions and an exit option.
-- [ ] Invalid input handled without crashing.
-- [ ] Sample data available at startup.
-- [ ] Official PROJECT_CARD.md with team details and task distribution.
-- [ ] README.md with execution instructions, menu description, class diagram and AI usage disclosure.
-- [ ] Individual team commits and sprint-1 submission tag.
+- [x] At least four domain classes (our design has exactly five).
+- [x] Private fields and final immutable properties.
+- [x] Validated constructors and necessary setters.
+- [x] Abstract superclass and at least two subclasses with distinct behavior.
+- [x] Polymorphic invocation of overridden fee calculation in a loop over parent-type sessions, without instanceof.
+- [x] Encapsulated ownership of object collections and iteration using List.
+- [x] Enum with associated values.
+- [x] Identity-based equals() and hashCode().
+- [x] Business rules involving multiple collaborating objects.
+- [x] Console separated from business logic, with at least four meaningful menu actions and an exit option.
+- [ ] Invalid input handled without crashing (implemented; final runtime verification pending).
+- [x] Sample data available at startup.
+- [x] Official PROJECT_CARD.md with team details and task distribution.
+- [x] README.md with execution instructions, menu description, class diagram and AI usage disclosure.
+- [x] Individual team commits.
+- [ ] sprint-1 submission tag.
 
 ## Planned repository structure
 
@@ -242,6 +243,6 @@ Use classes, constructors, encapsulation, arrays, List/ArrayList, loops, conditi
 
 Sprint 2 may extend this system with real timestamps, file persistence, custom exceptions, automated tests and a graphical interface, subject to the official Sprint 2 brief.
 
-This document is the proposed implementation plan, not a claim that the features are already implemented. Pricing and business rules are project-specific design choices, not course-mandated values. The official project card and README remain separate submission deliverables.
+This document records the implementation plan and the current Sprint 1 checklist. Final runtime verification and tagging remain pending. Pricing and business rules are project-specific design choices, not course-mandated values. The official project card and README remain separate submission deliverables.
 
 Course reference: [Official Sprint 1 requirements](https://evisp.github.io/java-oop-course/projects/sprint-1/).
