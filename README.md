@@ -289,8 +289,7 @@ During development, I used AI as a support tool to review my code, help identify
 The implementation, code decisions and final changes in these classes are my own idea. AI was used for guidance and error checking, not to write these classes for me.
 
 ### Elkida Luzi
-
-*Individual AI usage disclosure to be added by Elkida Luzi.*
+I used AI as a source of guidance when I needed help or clarification. I used its suggestions to guide my decisions, but I completed most of my contribution to the project myself.
 
 ## Current Limitations
 
