@@ -212,12 +212,16 @@ classDiagram
 - [x] Identity-based equals() and hashCode().
 - [x] Business rules involving multiple collaborating objects.
 - [x] Console separated from business logic, with at least four meaningful menu actions and an exit option.
-- [ ] Invalid input handled without crashing (implemented; final runtime verification pending).
+- [x] Invalid menu choices, numbers, spot numbers and durations handled without crashing in runtime checks.
 - [x] Sample data available at startup.
 - [x] Official PROJECT_CARD.md with team details and task distribution.
 - [x] README.md with execution instructions, menu description, class diagram and AI usage disclosure.
 - [x] Individual team commits.
 - [ ] sprint-1 submission tag.
+
+## Verification
+
+Compilation with the Java 11 target succeeded. Runtime checks covered startup, registration and duplicate rejection, search, automatic and manual parking, checkout and both fee schedules, parking layout, reservation creation and cancellation, waiting list operations and offers, maintenance, history, statistics, invalid numeric input and exit. These checks were performed on source retrieved from GitHub with comments and formatting normalized and verified against the retrieved source. A fresh clone on the submission laptop should also be checked before tagging.
 
 ## Planned repository structure
 
@@ -243,6 +247,6 @@ Use classes, constructors, encapsulation, arrays, List/ArrayList, loops, conditi
 
 Sprint 2 may extend this system with real timestamps, file persistence, custom exceptions, automated tests and a graphical interface, subject to the official Sprint 2 brief.
 
-This document records the implementation plan and the current Sprint 1 checklist. Final runtime verification and tagging remain pending. Pricing and business rules are project-specific design choices, not course-mandated values. The official project card and README remain separate submission deliverables.
+This document records the implementation plan and the current Sprint 1 checklist. Compilation targeting Java 11 and runtime checks of all ten menu options passed. The Sprint 1 submission tag remains pending. Pricing and business rules are project-specific design choices, not course-mandated values. The official project card and README remain separate submission deliverables.
 
 Course reference: [Official Sprint 1 requirements](https://evisp.github.io/java-oop-course/projects/sprint-1/).
